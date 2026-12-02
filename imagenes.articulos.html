@@ -10,21 +10,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
     <style>
+
+
+
         :root {
             --azul-oscuro: #050510;
             --azul-brillante: rgb(71, 172, 250);
             --glass: rgba(255, 255, 255, 0.03);
         }
 
-        body {
-            font-family: 'Poppins', sans-serif;
-            background-color: var(--azul-oscuro);
-            color: rgb(227, 227, 227) ;
-            background-image: linear-gradient(rgba(71, 172, 250, 0.667), rgba(5, 5, 16, 0.9)), url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=80');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
 
         .navbar {
             background-color: rgba(71, 172, 250);
@@ -239,8 +233,6 @@
 
 
 
-
-
           <div class="col-md-4 col-lg-3">
     <div class="career-card d-flex flex-column h-100">
         <span class="badge badge-new rounded-pill px-3">NEW COLLECTIONS</span>
@@ -379,8 +371,66 @@
 
 
 
+ <div class="col-md-4 col-lg-3">
+                <div class="career-card">
+                    <span class="badge badge-new rounded-pill px-3">NEW COLLECTIONS </span>
+                    <div class="icon-box"><i class="bi bi-shield-lock"></i></div>
+                    <h5 class="fw-bold">CARGADOR</h5>
+                    <img src="cabecita.png" class="img-fluid rounded-4 shadow-lg" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Cyber Robot">
+                    <p class="stats-text mb-0">TIPO C 20W</p>
+                    <p class="stats-text mb-2"><strong>RD$:550</strong></p>
+                    <div class="mt-auto d-flex gap-2">
+                    <a href="power.html" class="btn btn-info rounded-pill fw-bold flex-fill btn-inscribirme">ORDENAR</a>
+                    </div>
+                </div>
+            </div>
 
+<div class="col-12 col-sm-6 col-md-5 col-lg-3">
+    <div class="career-card d-flex flex-column h-100">
+        <h5 class="fw-bold mt-2">COVERS SILICON</h5>
 
+        <!-- ID único para evitar conflicto con carruseles duplicados -->
+        <div id="carruselSiliconCover" class="carousel slide my-2" data-bs-ride="carousel" data-bs-interval="3000">
+            
+            <div class="carousel-indicators" style="margin-bottom: -15px;">
+                <button type="button" data-bs-target="#carruselSiliconCover" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Foto 1"></button>
+                <button type="button" data-bs-target="#carruselSiliconCover" data-bs-slide-to="1" aria-label="Foto 2"></button>
+                <button type="button" data-bs-target="#carruselSiliconCover" data-bs-slide-to="2" aria-label="Foto 3"></button>
+                <button type="button" data-bs-target="#carruselSiliconCover" data-bs-slide-to="3" aria-label="Foto 4"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="marco-blanco-frente-foto.png" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="marco-blanco-foto.png" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="marco-foto.png" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 3">
+                </div>
+                <div class="carousel-item">
+                    <img src="marco-blanco-atras-foto.png" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 4">
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carruselSiliconCover" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carruselSiliconCover" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+
+        <p class="stats-text mb-0 mt-2">Magsafe</p>
+        <p class="stats-text mb-2"><strong>RD$990</strong></p>
+        <div class="mt-auto d-flex gap-2">
+            <a href="contactos.html" class="btn btn-info rounded-pill fw-bold flex-fill btn-inscribirme">ORDENAR</a>
+        </div>
+    </div>
+</div>
 
 
              <div class="col-md-4 col-lg-3">
@@ -425,10 +475,15 @@
 
 <header class="py-5 text-center">
         <div class="container">
-            <h1 class="display-4 fw-bold mb-3"><span style="color: var(--azul-brillante);" >Diseño minimalista ,máxima protección </span></h1>
+            <h1 class="display-4 fw-bold mb-3"><span style="color: var(--azul-brillante);" >Diseño minimalista Máxima protección </span></h1>
            
         </div>  <hr>
     </header>
+
+
+
+
+    
 
 
     <main class="container pb-5">
@@ -489,11 +544,6 @@
         </div>
     </div>
 </div>
-
-
-
-
-
 
 
 
@@ -621,7 +671,7 @@
     </div>
 
     <!-- ================= TARJETA 4 ================= -->
-    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+    <div class="col-12 col-sm-6 col-md-5 col-lg-3">
         <div class="career-card d-flex flex-column h-100">
             <h5 class="fw-bold mt-2">COVERS SILICON</h5>
 
@@ -642,8 +692,16 @@
                     <div class="carousel-item">
                         <img src="morado-17-pro-max.png" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 5">
                     </div>
+                    
                     <div class="carousel-item">
-                        <img src="rosado-17-normal.png" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 6">
+                        <img src="rojo-17-pro-max.png" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 6">
+                    </div>
+                     
+                     <div class="carousel-item">
+                        <img src="azul-oscuro-17-pro-max.png" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 6">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="crema-17-pro-max.png" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 6">
                     </div>
                 </div>
                 <button class="carousel-control-prev" type="button" data-bs-target="#carruselProducto4" data-bs-slide="prev">
@@ -654,7 +712,7 @@
                 </button>
             </div>
 
-            <p class="stats-text mb-0">17 pro max </p>
+            <p class="stats-text mb-0">17 pro / 17 pro max </p>
             <p class="stats-text mb-2"><strong>RD$:295</strong></p>
             <div class="mt-auto d-flex gap-2">
                 <a href="contactos.html" class="btn btn-info rounded-pill fw-bold flex-fill btn-inscribirme">ORDENAR</a>
@@ -664,6 +722,7 @@
 
 </div>
    
+
 
    
   
@@ -675,9 +734,215 @@
 
 
 
+<header class="py-5 text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3"><span style="color: var(--azul-brillante);" >"Tu teléfono blindado, tu carga al instante"</span></h1>
+           
+        </div>  <hr>
+    </header>
 
 
 
+
+
+<div class="container py-4 position-relative">
+
+    
+    <!-- Contenedor deslizable horizontal -->
+    <div class="row flex-nowrap overflow-x-auto pb-3 g-3" id="trackSecciones" style="cursor: grab; user-select: none;">
+
+        <!-- ================= SECCIÓN 1 ================= -->
+        <div class="col-10 col-sm-6 col-md-4 col-lg-3 flex-shrink-0" id="seccion1">
+            <div class="career-card d-flex flex-column h-100">
+                <h5 class="fw-bold mt-2">COVERS MAGSAFE MATTE</h5>
+                <div id="carruselSec1" class="carousel slide my-2" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="negro-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="azul-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="rosa-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 3">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="verd-aqua-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 4">
+                        </div>
+                         <div class="carousel-item">
+                            <img src="blanco-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 4">
+                        </div>
+                         <div class="carousel-item">
+                            <img src="morado-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 4">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carruselSec1" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carruselSec1" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </button>
+                </div>
+                <p class="stats-text mb-0">12 normal/ 12 pro /12 pro max</p>
+                <p class="stats-text mb-2"><strong>RD$:395</strong></p>
+                <div class="mt-auto d-flex gap-2">
+                    <a href="contactos.html" class="btn btn-info rounded-pill fw-bold flex-fill btn-inscribirme">ORDENAR</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= SECCIÓN 2 ================= -->
+        <div class="col-10 col-sm-6 col-md-4 col-lg-3 flex-shrink-0" id="seccion2">
+            <div class="career-card d-flex flex-column h-100">
+                <h5 class="fw-bold mt-2">COVERS MAGSAFE MATTE</h5>
+                <div id="carruselSec2" class="carousel slide my-2" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="rosa-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="negro-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="azul-matte.png"false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 3">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="verd-aqua-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 4">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="morado-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 5">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="blanco-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 5">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carruselSec2" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carruselSec2" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </button>
+                </div>
+                <p class="stats-text mb-0">15 normal/ 15 pro / 15 pro max</p>
+                <p class="stats-text mb-2"><strong>RD$:395</strong></p>
+                <div class="mt-auto d-flex gap-2">
+                    <a href="contactos.html" class="btn btn-info rounded-pill fw-bold flex-fill btn-inscribirme">ORDENAR</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= SECCIÓN 3 ================= -->
+        <div class="col-10 col-sm-6 col-md-4 col-lg-3 flex-shrink-0" id="seccion3">
+            <div class="career-card d-flex flex-column h-100">
+                <h5 class="fw-bold mt-2">COVERS MAGSAFE MATTE</h5>
+                <div id="carruselSec3" class="carousel slide my-2" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="blanco-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="rosa-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="azul-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 3">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="negro-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 4">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="verd-aqua-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 5">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="morado-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 6">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carruselSec3" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carruselSec3" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </button>
+                </div>
+                <p class="stats-text mb-0">16 normal / 16 plus / 16 pro max</p>
+                <p class="stats-text mb-2"><strong>RD$:395</strong></p>
+                <div class="mt-auto d-flex gap-2">
+                    <a href="contactos.html" class="btn btn-info rounded-pill fw-bold flex-fill btn-inscribirme">ORDENAR</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= SECCIÓN 4 ================= -->
+        <div class="col-10 col-sm-6 col-md-4 col-lg-3 flex-shrink-0" id="seccion4">
+            <div class="career-card d-flex flex-column h-100">
+                <h5 class="fw-bold mt-2">COVERS MAGSAFE MATTE</h5>
+                <div id="carruselSec4" class="carousel slide my-2" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="azul-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="verd-aqua-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 2">
+                        </div>
+                         <div class="carousel-item">
+                            <img src="blanco-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="negro-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="rosa-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="morado-matte.png" draggable="false" class="img-fluid rounded-4 shadow-lg mx-auto d-block" style="border: 1px solid var(--azul-brillante); max-width: 80%;" alt="Foto 2">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carruselSec4" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carruselSec4" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </button>
+                </div>
+                <p class="stats-text mb-0">14 normal/ 14 pro / 14 pro max</p>
+                <p class="stats-text mb-2"><strong>RD$:395</strong></p>
+                <div class="mt-auto d-flex gap-2">
+                    <a href="contactos.html" class="btn btn-info rounded-pill fw-bold flex-fill btn-inscribirme">ORDENAR</a>
+                </div>
+            </div>
+        </div>
+
+    
+   
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
 
 
 
